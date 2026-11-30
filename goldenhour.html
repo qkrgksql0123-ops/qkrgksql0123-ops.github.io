@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>골든아워 | 박한비 Portfolio</title>
+  <meta name="description" content="실시간 병상과 실제 도로 소요시간으로 응급실을 추천하는 골든아워의 풀스택 구조와 UI/UX 설계를 정리한 프로젝트 상세 페이지입니다.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">hanbi<span>.dev</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="주 메뉴">
+        <ul class="nav-list">
+          <li><a href="index.html#home">home</a></li>
+          <li><a href="index.html#projects" aria-current="page">projects</a></li>
+          <li><a href="index.html#flow">flow</a></li>
+          <li><a href="index.html#tech">tech</a></li>
+          <li><a href="index.html#uiux">ui/ux</a></li>
+          <li><a href="index.html#contact">contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="case-hero">
+      <div class="container">
+        <a class="back-link" href="index.html#projects">← cd ../projects</a>
+        <div class="case-hero-grid">
+          <div>
+            <p class="eyebrow">project 02 · team code blue</p>
+            <h1 class="case-title">골든아워</h1>
+            <p class="case-sub">응급 상황에서 보호자가 직접 이송할 때, 실시간 병상과 실제 도로 소요시간을 함께 따져 "지금 가장 빨리 갈 수 있고 자리도 있는" 응급실을 순서대로 알려 주는 웹 서비스입니다.</p>
+            <dl class="case-meta">
+              <div><dt>role</dt><dd>백엔드 리드 · 프론트 기능</dd></div>
+              <div><dt>team</dt><dd>코드블루 · 4인</dd></div>
+              <div><dt>period</dt><dd>2026.09.08 – 11.24</dd></div>
+              <div><dt>type</dt><dd>Full-Stack Web · PWA</dd></div>
+            </dl>
+            <div class="btn-row">
+              <button class="btn btn--primary" type="button" data-video="assets/video/goldenhour-demo.mp4" data-video-title="골든아워 화면 시연">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>시연 영상 보기</button>
+              <a class="btn btn--ghost" href="https://github.com/qkrgksql0123-ops/golden-hour" target="_blank" rel="noopener">GitHub 저장소</a>
+            </div>
+          </div>
+          <aside class="gh-panel" aria-label="GitHub 저장소 정리">
+            <div class="gh-head"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><a href="https://github.com/qkrgksql0123-ops/golden-hour" target="_blank" rel="noopener">qkrgksql0123-ops/golden-hour</a><span class="gh-badge">Public</span></div>
+            <div class="gh-stats">
+              <div><b>22</b><span>commits (main)</span></div>
+              <div><b>6</b><span>branches</span></div>
+              <div><b>11주</b><span>09.08 – 11.24</span></div>
+            </div>
+            <div class="gh-block">
+              <h4>structure · monorepo</h4>
+<pre class="gh-tree"><b>golden-hour/</b>
+├── <b>backend/</b>    Spring Boot 4.1 (Java 17) + PostgreSQL
+├── <b>frontend/</b>   React + TypeScript (Vite)
+├── <b>docs/</b>       ERD · API 명세 · 프로젝트 정리
+└── docker-compose.yml   로컬 PostgreSQL</pre>
+            </div>
+            <div class="gh-block">
+              <h4>branches · <span style="color:var(--accent)">■</span> 내 브랜치</h4>
+              <ul class="gh-branches"><li>main</li><li class="me">backend/hanbi</li><li>backend/hyunbin</li><li>frontend/minwoo</li><li>frontend/hoonhee</li></ul>
+            </div>
+            <div class="gh-block">
+              <h4>run</h4>
+<pre class="gh-tree">docker compose up -d          <b># DB</b>
+cd backend  && ./gradlew bootRun   <b># :8080</b>
+cd frontend && npm run dev         <b># :5173</b></pre>
+            </div>
+            <div class="gh-block">
+              <h4>contributors</h4>
+              <ul class="gh-people"><li><strong>박한비 (백엔드 리드)</strong><span>병상 동기화 · 추천 API · 프론트 기능</span></li><li>김민우<span>목록 · 지도 · 상세 UI</span></li><li>주현빈<span>소아 필터 · 공지 · 전화</span></li><li>정훈희<span>프론트엔드</span></li></ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="container case-layout">
+      <aside class="toc" aria-label="목차">
+        <ol>
+          <li><a href="#overview">01 Overview</a></li>
+          <li><a href="#role">02 My Role</a></li>
+          <li><a href="#stack">03 Tech Stack</a></li>
+          <li><a href="#architecture">04 Architecture</a></li>
+          <li><a href="#backend">05 Backend</a></li>
+          <li><a href="#frontend">06 Frontend</a></li>
+          <li><a href="#uiux">07 UI/UX</a></li>
+          <li><a href="#challenge">08 Challenge</a></li>
+          <li><a href="#result">09 Result</a></li>
+        </ol>
+      </aside>
+
+      <article>
+        <!-- ===== 01 OVERVIEW ===== -->
+        <section class="case-section" id="overview">
+          <p class="eyebrow">01 · Overview</p>
+          <h2>가까운 병원이 항상 빠른 것은 아니다</h2>
+          <p class="lead">직선거리로 가까워도 길이 막히거나 병상이 없으면 소용없습니다. 골든아워는 "거리"가 아니라 "도착 시간"과 "자리"로 응급실 순서를 정합니다.</p>
+          <ul class="bullets">
+            <li><strong>도착 시간순 응급실 추천</strong>: 가까운 10곳의 실제 도로 시간을 구하고, 병상이 0이면 30분 페널티. 거리순과 순위가 뒤바뀐 병원은 표시</li>
+            <li><strong>증상 채팅</strong>: 위험 신호면 119를 먼저 안내하고, 필요한 장비(CT·MRI 등)가 있으면서 자리가 있는 병원만 남김</li>
+            <li><strong>119 신고 도우미 · 접수 카드</strong>: 미리 적어 둔 건강 정보로 신고 문장과 접수 카드를 자동 작성</li>
+            <li><strong>길 안내 · 야간 진료 병원·약국 · 응급처치 안내 · PWA</strong></li>
+            <li><strong>안전 장치</strong>: 서버 장애 시 119 안내, 60분 이상 지난 병상 정보 경고, 추정 시간은 "추정"으로 표시</li>
+          </ul>
+        </section>
+
+        <!-- ===== 02 MY ROLE ===== -->
+        <section class="case-section" id="role">
+          <p class="eyebrow">02 · My Role</p>
+          <h2>내가 한 일</h2>
+          <p>4인 팀에서 백엔드 리드를 맡았고, 백엔드와 함께 프론트 기능 상당수를 구현했습니다. (커밋 기록 기준)</p>
+          <div class="table-wrap">
+            <table class="change-table">
+              <thead><tr><th scope="col">팀원</th><th scope="col">담당</th></tr></thead>
+              <tbody>
+                <tr><td><strong>박한비</strong></td><td>초기 프로젝트 구조, ERD·API 문서 / 병상 동기화와 추천·약국 API / 길안내, 장비 필터, 공유, 응급처치, 테마, 모바일 화면, 증상 입력, 등급 배지, 마이페이지, 접수 카드, 119 신고 도우미</td></tr>
+                <tr><td>김민우</td><td>진입 화면, 응급실 목록, 지도, 상세 UI, 길찾기 경로 페이지, 시설 카드</td></tr>
+                <tr><td>주현빈</td><td>소아 전용 필터, 진료 제한 공지, 전화 버튼</td></tr>
+                <tr><td>정훈희</td><td>프론트엔드</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ===== 03 TECH STACK ===== -->
+        <section class="case-section" id="stack">
+          <p class="eyebrow">03 · Tech Stack</p>
+          <h2>기술 구성</h2>
+          <div class="table-wrap">
+            <table class="change-table">
+              <thead><tr><th scope="col">계층</th><th scope="col">기술</th><th scope="col">용도</th></tr></thead>
+              <tbody>
+                <tr><td>Frontend</td><td>React 19 · TypeScript · Vite · React Router 7 · axios</td><td>화면 9개, 서비스 워커로 PWA(설치·오프라인 화면)</td></tr>
+                <tr><td>Backend</td><td>Spring Boot 4.1 (Java 17) · Spring Data JPA</td><td>추천·병원·경로·시설 API, 1분 주기 병상 동기화</td></tr>
+                <tr><td>Database</td><td>PostgreSQL 16 (Docker Compose)</td><td>병원·병상 이력·진료시간·검색 기록 7개 테이블</td></tr>
+                <tr><td>External</td><td>국립중앙의료원 응급실 실시간 병상 API</td><td>1분마다 동기화</td></tr>
+                <tr><td></td><td>카카오 지도 SDK · 로컬 검색 · 모빌리티 길찾기</td><td>지도, 병·의원 검색, 실제 도로 소요시간과 경로</td></tr>
+                <tr><td></td><td>공공데이터 약국 위치 API</td><td>야간 약국</td></tr>
+                <tr><td>Run</td><td>로컬 Docker + Vite 개발 서버 + Spring Boot</td><td>서버 배포는 하지 않았고, 시연은 ngrok·cloudflared 터널</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>왜 PostgreSQL인가</h3>
+          <p>처음엔 OOTD에서 쓴 DynamoDB도 검토했지만, 이 서비스의 데이터는 성격이 다릅니다.</p>
+          <ul class="bullets">
+            <li><strong>데이터가 서로 연결됨</strong>: 병원 ↔ 병상 이력 ↔ 진료시간, 검색 기록 ↔ 후보 병원처럼 테이블 간 관계가 많음</li>
+            <li><strong>쌓이는 데이터를 집계</strong>: 병상 이력, "거리순 1위와 시간순 1위가 달랐던 비율" 같은 통계를 SQL로 계산</li>
+            <li><strong>위치 검색 확장</strong>: 설계 문서(docs/ERD.md)에 PostGIS 반경 검색(ST_DWithin + 공간 인덱스)을 붙일 계획</li>
+            <li><strong>같은 개발 환경</strong>: Docker 공식 이미지로 팀원 모두 같은 DB를 띄움</li>
+          </ul>
+        </section>
+
+        <!-- ===== 04 ARCHITECTURE ===== -->
+        <section class="case-section" id="architecture">
+          <p class="eyebrow">04 · Architecture</p>
+          <h2>요청은 어떤 경로로 처리되는가</h2>
+
+          <div class="flow" data-flow="gh"></div>
+
+          <h3>추천 순위는 이렇게 정해집니다</h3>
+          <div class="flow-steps">
+            <div><b>반경 내 병원 조회</b>DB에 1분마다 동기화된 최신 병상과 함께 거리순 목록 생성</div>
+            <div><b>실제 도로 시간</b>가까운 10곳만 카카오 길찾기로 도착 시간 계산 (호출 수 제한)</div>
+            <div><b>병상 페널티</b>병상이 0인 병원은 +30분. 자리가 없는 곳은 뒤로</div>
+            <div><b>두 순위를 함께 응답</b>거리순·시간순을 둘 다 내려줘서 화면이 "거리순 N위 → 1위" 역전을 바로 표시</div>
+          </div>
+          <h3 id="simulator">순위 시뮬레이터</h3>
+          <p>도로 시간과 빈 병상 수(지금 환자를 받을 수 있는 응급실 침대 수)를 바꿔 보세요. 실제 서비스와 같은 규칙(도로 시간 + 빈 병상이 0이면 30분)으로 순위가 다시 정렬됩니다. 병원 이름과 수치는 예시입니다.</p>
+          <div class="sim" data-sim>
+            <div class="sim-top"><strong>거리순 vs 도착 시간순</strong><p>score = 도로 소요시간 + (빈 병상 0 ? 30분 : 0)</p></div>
+            <div class="sim-body">
+              <div class="sim-col"><h4>조건 바꾸기</h4><div data-r="ctrls"></div></div>
+              <div class="sim-col"><h4>거리순 (직선거리)</h4><ol class="rank-list" data-r="dist"></ol></div>
+              <div class="sim-col"><h4>골든아워 추천 (도착 시간순)</h4><ol class="rank-list" data-r="time" aria-live="polite"></ol></div>
+            </div>
+            <p class="sim-foot" data-r="foot"></p>
+          </div>
+          <p style="margin-top:14px">검색할 때마다 후보 병원별 거리순위·시간순위·점수를 기록해 두고, 거리순 1위와 시간순 1위가 달랐던 비율을 <code>/api/v1/stats/rank-reversal</code>로 집계합니다. "가까운 병원이 항상 빠른 것은 아니다"를 데이터로 확인하기 위한 설계입니다.</p>
+        </section>
+
+        <!-- ===== 05 BACKEND ===== -->
+        <section class="case-section" id="backend">
+          <p class="eyebrow">05 · Backend</p>
+          <h2>API와 데이터 설계</h2>
+          <h3>API</h3>
+          <div class="table-wrap">
+            <table class="change-table">
+              <thead><tr><th scope="col">Method</th><th scope="col">Endpoint</th><th scope="col">기능</th></tr></thead>
+              <tbody>
+                <tr><td class="api-method">GET</td><td class="api-method">/api/v1/hospitals/recommend</td><td>거리순 + 도착 시간순 추천 (반경, 검색 기록 여부)</td></tr>
+                <tr><td class="api-method">GET</td><td class="api-method">/api/v1/hospitals/nearby</td><td>반경 내 병원과 최신 병상</td></tr>
+                <tr><td class="api-method">GET</td><td class="api-method">/api/v1/hospitals/{id}</td><td>병원 상세 (병상, CT·MRI 등 장비)</td></tr>
+                <tr><td class="api-method">GET</td><td class="api-method">/api/v1/route</td><td>실제 도로 경로와 턴바이턴 안내</td></tr>
+                <tr><td class="api-method">GET</td><td class="api-method">/api/v1/facilities/open-now</td><td>지금 문 연 약국·병의원</td></tr>
+                <tr><td class="api-method">GET</td><td class="api-method">/api/v1/stats/rank-reversal</td><td>거리순 1위와 시간순 1위가 달랐던 비율</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>API 플레이그라운드</h3>
+          <p>엔드포인트를 누르면 요청(curl)과 응답이 터미널에 출력됩니다. 필드 이름은 프론트 코드 기준이고, 값은 예시입니다.</p>
+          <div class="pg" data-pg="gh">
+            <ul class="pg-list" aria-label="API 목록"></ul>
+            <div class="term"><div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>api-playground</span></div><div class="term-body" aria-live="polite"></div></div>
+          </div>
+
+          <h3>ERD (7개 테이블)</h3>
+          <div class="erd" role="img" aria-label="ERD: hospital은 bed_status_history, hospital_hours, search_result_candidate와 1대N. search_log는 search_result_candidate와 1대N. pharmacy는 pharmacy_hours와 1대N.">
+            <div class="erd-table"><h4>hospital</h4><p>병원 정보 + 최신 병상 수 + 장비를 한 행에 함께 저장해 목록 조회를 빠르게</p></div>
+            <div class="erd-table"><h4>bed_status_history</h4><p>병상 수가 <strong>바뀔 때만</strong> 기록 → hospital</p></div>
+            <div class="erd-table"><h4>hospital_hours</h4><p>진료시간 → hospital</p></div>
+            <div class="erd-table"><h4>search_log</h4><p>검색 1건 = 로그 1건. 위치는 약 1km 단위로만 저장 (개인 위치 보호)</p></div>
+            <div class="erd-table"><h4>search_result_candidate</h4><p>검색 시점의 후보 병원별 거리순위·시간순위·점수 → search_log, hospital</p></div>
+            <div class="erd-table"><h4>pharmacy · pharmacy_hours</h4><p>약국 위치와 영업시간 (1:N)</p></div>
+          </div>
+          <ul class="erd-rel">
+            <li>hospital 1 ── N bed_status_history</li>
+            <li>hospital 1 ── N hospital_hours</li>
+            <li>hospital 1 ── N search_result_candidate N ── 1 search_log</li>
+            <li>pharmacy 1 ── N pharmacy_hours</li>
+          </ul>
+        </section>
+
+        <!-- ===== 06 FRONTEND ===== -->
+        <section class="case-section" id="frontend">
+          <p class="eyebrow">06 · Frontend</p>
+          <h2>화면 구현</h2>
+<pre class="code"><code>// 라우트 9개 (React Router 7)
+/start        시작 화면 · 건강 정보 3단계 입력
+/             메인
+/emergency    응급실 추천 목록 + 지도 + 증상 채팅
+/route/:id    길 안내
+/card         접수 카드
+/night-care   야간 진료 병원 · 약국
+/first-aid    응급처치 안내
+/mypage       건강 정보 수정
+*             없는 주소 안내</code></pre>
+          <h3>설계 포인트</h3>
+          <ul class="bullets">
+            <li><strong>순위 계산은 서버에서</strong>: 서버가 거리순·시간순 두 목록을 모두 내려주고, 프론트는 화면용 형태로 변환만 함</li>
+            <li><strong>API 주소를 비워 두기</strong>: 같은 주소로 <code>/api</code>를 부르고 Vite 프록시가 백엔드(8080)로 넘김 → PC·휴대폰·터널 어디서 열어도 같은 설정</li>
+            <li><strong>가짜 데이터는 명시적으로만</strong>: 목 데이터는 <code>VITE_USE_MOCK=true</code>일 때만. 평소 서버가 죽으면 연결 실패 안내</li>
+            <li><strong>건강 정보는 브라우저에만</strong>: 입력한 정보는 이 기기 브라우저에 저장하고 서버로 보내지 않음</li>
+          </ul>
+        </section>
+
+        <!-- ===== 07 UI/UX ===== -->
+        <section class="case-section" id="uiux">
+          <p class="eyebrow">07 · UI/UX</p>
+          <h2>급한 사람을 위한 화면</h2>
+          <p class="lead">사용자는 손이 떨리고 마음이 급한 보호자입니다. 읽을 것과 누를 것을 줄이고, 틀린 정보를 믿게 만들지 않는 데 집중했습니다.</p>
+
+          <div class="table-wrap">
+            <table class="change-table">
+              <thead><tr><th scope="col">화면</th><th scope="col">사용자 상황</th><th scope="col">설계</th></tr></thead>
+              <tbody>
+                <tr><td>시작 화면</td><td>지금 응급 상황이라 입력할 여유가 없음</td><td>"지금 응급 상황인가요?" 건너뛰기 버튼을 입력 폼보다 위에 배치</td></tr>
+                <tr><td>추천 목록</td><td>어느 병원으로 갈지 바로 정해야 함</td><td>병원마다 도착 분(큰 숫자)을 맨 오른쪽에, 병상은 색 배지로. 거리순과 순위가 다르면 표시</td></tr>
+                <tr><td>병원 상세</td><td>가서 진료를 못 받을까 불안함</td><td>병상·장비와 함께 "출발 전 전화 확인" 버튼을 가장 크게</td></tr>
+                <tr><td>119 신고</td><td>전화로 위치·상태를 설명하기 어려움</td><td>미리 적은 정보로 그대로 읽을 문장을 만들어 줌</td></tr>
+                <tr><td>모든 화면</td><td>정보가 오래됐거나 서버가 죽을 수 있음</td><td>60분 지난 병상은 경고, 추정 시간은 "추정"으로 표시, 장애 시 119 안내. 상단에는 항상 "의식·호흡 이상이면 즉시 119"</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>화면</h3>
+          <div class="gallery">
+            <figure class="shot"><img src="assets/img/goldenhour/start.jpg" alt="시작 화면: 건강 정보 3단계 입력과 응급 상황 건너뛰기 버튼" loading="lazy" width="800" height="500"><figcaption><strong>01</strong>시작 화면</figcaption></figure>
+            <figure class="shot"><img src="assets/img/goldenhour/home.jpg" alt="메인 화면" loading="lazy" width="800" height="500"><figcaption><strong>02</strong>메인</figcaption></figure>
+            <figure class="shot"><img src="assets/img/goldenhour/emergency.jpg" alt="도착 시간순 응급실 목록과 지도" loading="lazy" width="800" height="500"><figcaption><strong>03</strong>도착 시간순 추천</figcaption></figure>
+            <figure class="shot"><img src="assets/img/goldenhour/symptom.jpg" alt="증상 채팅: 아이가 열이 39도라고 입력한 결과" loading="lazy" width="800" height="500"><figcaption><strong>04</strong>증상 채팅</figcaption></figure>
+            <figure class="shot"><img src="assets/img/goldenhour/detail.jpg" alt="병원 상세: 병상, 장비, 출발 전 전화 확인 버튼" loading="lazy" width="800" height="500"><figcaption><strong>05</strong>병원 상세</figcaption></figure>
+            <figure class="shot"><img src="assets/img/goldenhour/call119.jpg" alt="119 신고 도우미: 읽을 문장" loading="lazy" width="800" height="500"><figcaption><strong>06</strong>119 신고 도우미</figcaption></figure>
+            <figure class="shot"><img src="assets/img/goldenhour/route.jpg" alt="길 안내: 실제 도로 경로 지도" loading="lazy" width="800" height="500"><figcaption><strong>07</strong>길 안내</figcaption></figure>
+            <figure class="shot"><img src="assets/img/goldenhour/nightcare.jpg" alt="야간 진료 병원과 약국 목록" loading="lazy" width="800" height="500"><figcaption><strong>08</strong>야간 진료·약국</figcaption></figure>
+            <figure class="shot"><img src="assets/img/goldenhour/firstaid.jpg" alt="응급처치 안내" loading="lazy" width="800" height="500"><figcaption><strong>09</strong>응급처치 안내</figcaption></figure>
+          </div>
+        </section>
+
+        <!-- ===== 08 CHALLENGE ===== -->
+        <section class="case-section" id="challenge">
+          <p class="eyebrow">08 · Challenge</p>
+          <h2>문제 해결</h2>
+
+          <h3>길찾기 API 승인 전이라 도로 시간을 알 수 없음 (10월)</h3>
+          <div class="issue">
+            <div><b>ISSUE</b>핵심 기능인 "도착 시간순"을 만들어야 하는데 길찾기 API 승인이 나지 않음</div>
+            <div><b>DECISION</b>기다리지 않고 직선거리 × 1.4 ÷ 시속 40km 추정치로 먼저 구현</div>
+            <div><b>DESIGN</b>시간 계산을 함수 하나로 분리해, 나중에 그 함수만 바꾸면 되게 설계</div>
+            <div><b>RESULT</b>승인 후 함수만 실제 도로 시간으로 교체. 추정값은 화면에 "추정"으로 표시</div>
+          </div>
+
+          <h3>휴대폰·터널로 열면 API 연결 실패 (11월 10일)</h3>
+          <div class="issue">
+            <div><b>ISSUE</b>PC에선 되는데 휴대폰이나 ngrok 터널로 열면 API 호출이 전부 실패</div>
+            <div><b>CAUSE</b>API 주소를 <code>http://localhost:8080</code>으로 적어서, 휴대폰에서는 휴대폰 자기 자신을 가리킴</div>
+            <div><b>ACTION</b>API 기본 주소를 비워 같은 주소로 요청하고, Vite 개발 서버가 <code>/api</code>를 백엔드로 넘기게 변경</div>
+            <div><b>RESULT</b>PC · 같은 와이파이 · 터널 어디서 열어도 같은 설정으로 동작</div>
+          </div>
+
+          <h3>음성 입력이 기기마다 불안정 (11월)</h3>
+          <div class="issue">
+            <div><b>ISSUE</b>증상을 음성으로 받으려 했지만 기기·브라우저마다 인식이 불안정</div>
+            <div><b>DECISION</b>급한 상황에서 실패하는 기능은 없는 것보다 위험하다고 판단</div>
+            <div><b>ACTION</b>글로 쓰는 증상 채팅으로 교체</div>
+            <div><b>RESULT</b>예시 문장 버튼으로 타이핑 부담도 줄임</div>
+          </div>
+        </section>
+
+        <!-- ===== 09 RESULT ===== -->
+        <section class="case-section" id="result">
+          <p class="eyebrow">09 · Result &amp; Retro</p>
+          <h2>결과와 개선할 점</h2>
+          <h3>결과</h3>
+          <ul class="bullets">
+            <li>국립중앙의료원 실시간 병상 + 카카오 실제 도로 시간을 결합한 응급실 추천 완성</li>
+          </ul>
+          <h3>개선할 점</h3>
+          <ul class="bullets">
+            <li>PostGIS + Flyway 도입 (지금은 병원 전체를 읽어 자바에서 거리 계산, 스키마는 ddl-auto: update)</li>
+            <li>백엔드 · 프론트 테스트와 CI</li>
+            <li>동기화 실패 알림, 외부 API 상태 엔드포인트</li>
+            <li>증상 규칙을 의료진 검수를 받아 정리</li>
+            <li>로컬 + 터널 시연 → 실제 서버 배포</li>
+          </ul>
+        </section>
+      </article>
+    </div>
+
+    <section class="case-cta">
+      <div class="container btn-row">
+        <a class="btn btn--ghost" href="ootd.html">← 이전 프로젝트: OOTD-LOGIC</a>
+        <a class="btn btn--primary" href="index.html#projects">프로젝트 목록</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="site-footer container">© 2026 박한비. Built with HTML · CSS · JavaScript, hosted on GitHub Pages.</div>
+
+  <dialog class="video-modal" id="video-modal" aria-labelledby="video-modal-title">
+    <div class="video-modal__bar">
+      <span class="video-modal__title" id="video-modal-title">데모 영상</span>
+      <button class="video-modal__close" type="button" aria-label="영상 닫기">×</button>
+    </div>
+    <div class="video-modal__frame"></div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

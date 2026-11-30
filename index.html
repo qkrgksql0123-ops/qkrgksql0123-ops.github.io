@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>박한비 | Full-Stack Project Portfolio</title>
+  <meta name="description" content="OOTD-LOGIC과 골든아워, 두 개의 풀스택 팀 프로젝트를 요청 흐름·API·UI/UX 중심으로 정리한 포트폴리오입니다.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">hanbi<span>.dev</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="주 메뉴">
+        <ul class="nav-list">
+          <li><a href="#home" aria-current="page">home</a></li>
+          <li><a href="#projects">projects</a></li>
+          <li><a href="#flow">flow</a></li>
+          <li><a href="#tech">tech</a></li>
+          <li><a href="#uiux">ui/ux</a></li>
+          <li><a href="#contact">contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">full-stack project portfolio · 2026</p>
+          <h1 class="hero-title">서버에서 화면까지,<br>요청이 지나가는 길을<br><em>직접 만든</em> 개발자</h1>
+          <p class="hero-desc">신구대학교 컴퓨터소프트웨어과 박한비입니다. 두 팀 프로젝트에서 백엔드 리드를 맡아 API·DB·AWS를 설계하고, 화면과 사용자 흐름까지 직접 구현했습니다.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#projects">프로젝트 보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost" href="#flow">요청 흐름 실행해 보기</a>
+          </div>
+          <ul class="hero-stats" aria-label="요약">
+            <li><b>2</b><span>풀스택 팀 프로젝트</span></li>
+            <li><b>28</b><span>설계·구현한 API</span></li>
+            <li><b>11</b><span>DB 테이블</span></li>
+          </ul>
+        </div>
+        <!-- 코드 → 화면 → 코드로 반복되는 무대 (js/main.js 5번) -->
+        <div class="term stage" id="hero-stage" aria-label="서버 코드와 프론트 코드가 실제 화면으로 바뀌는 애니메이션">
+          <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span id="hero-bar">hanbi@portfolio: ~</span></div>
+          <div class="term-body" id="hero-term"></div>
+          <!-- 골든아워 미리보기 -->
+          <div class="preview" data-pv="gh" aria-hidden="true">
+            <div class="pv-top"><b>지금 갈 수 있는 응급실</b><span>의식·호흡 이상이면 119</span></div>
+            <div class="pv-card" style="transition-delay:.15s"><span class="rk">1</span><div><div class="nm">D 병원</div><div class="bd"><i>빈 병상 2</i><i class="up">거리 4위 → 1위</i></div></div><span class="eta">9<small>분</small></span></div>
+            <div class="pv-card" style="transition-delay:.3s"><span class="rk">2</span><div><div class="nm">B 병원</div><div class="bd"><i>빈 병상 3</i></div></div><span class="eta">12<small>분</small></span></div>
+            <div class="pv-card" style="transition-delay:.45s"><span class="rk">3</span><div><div class="nm">C 의료원</div><div class="bd"><i>빈 병상 5</i></div></div><span class="eta">14<small>분</small></span></div>
+            <div class="pv-card" style="transition-delay:.6s"><span class="rk">4</span><div><div class="nm">A 병원</div><div class="bd"><i class="no">빈 병상 0 · +30분</i></div></div><span class="eta">48<small>분</small></span></div>
+            <div class="pv-btn" style="transition-delay:.75s">🚨 119 신고 도우미</div>
+          </div>
+          <!-- OOTD 미리보기 -->
+          <div class="preview pv-ootd" data-pv="ootd" aria-hidden="true">
+            <div class="po-nav"><b><i></i>OOTD-LOGIC</b><span>Home</span><span class="on">AI 코디 추천</span><span>디지털 옷장</span></div>
+            <p class="po-title">AI 기반 오늘의 코디 추천</p>
+            <div class="po-cond"><span>기온 <b>3°C</b></span><span>날씨 <b>맑음</b></span><span>미세먼지 <b>좋음</b></span></div>
+            <div class="po-outfit">
+              <div class="pv-card"><i class="sw" style="background:#3b3b3b"></i><div><div class="nm">울 코트</div><div class="sub">아우터 · 내 옷장</div></div></div>
+              <div class="pv-card"><i class="sw" style="background:#1f2a44"></i><div><div class="nm">네이비 셔츠</div><div class="sub">상의 · 내 옷장</div></div></div>
+              <div class="pv-card"><i class="sw" style="background:#8a8a8a"></i><div><div class="nm">그레이 슬랙스</div><div class="sub">하의 · 내 옷장</div></div></div>
+            </div>
+            <div class="pv-btn po-btn">코디 추천 받기</div>
+          </div>
+          <span class="stage-status" id="hero-status" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="eyebrow">projects</p>
+        <h2 class="section-title reveal">프로젝트</h2>
+        <p class="section-lead reveal">기획부터 서버·DB·화면까지 만든 두 개의 웹 서비스입니다. 상세 페이지 첫 화면에 GitHub 저장소와 정리를, 본문에 실행해 볼 수 있는 요청 흐름과 API를 넣었습니다.</p>
+
+        <div class="project-list">
+          <article class="project-card reveal">
+            <div class="project-card__media">
+              <img src="assets/img/ootd/after_index.jpg" alt="OOTD-LOGIC 메인 화면" loading="lazy" width="1440" height="900">
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__no">01 · team trion · 2026.03 – 11</p>
+              <h3 class="project-card__title">OOTD-LOGIC</h3>
+              <p>날씨·내 옷장·퍼스널 컬러를 조합해 오늘의 코디를 추천하는 AI 패션 추천 웹 서비스</p>
+              <dl class="meta">
+                <dt>role</dt><dd>팀장 · 백엔드 / 배포 / AI 연동 · UI/UX 개편</dd>
+                <dt>team</dt><dd>3인</dd>
+              </dl>
+              <ul class="tags" aria-label="사용 기술"><li>Spring Boot</li><li>JWT</li><li>DynamoDB</li><li>S3</li><li>Bedrock</li><li>EC2</li></ul>
+              <div class="btn-row">
+                <a class="btn btn--primary" href="ootd.html">상세 보기</a>
+                <button class="btn btn--ghost" type="button" data-video="assets/video/ootd-demo.mp4" data-video-title="OOTD-LOGIC 화면 시연">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>시연 영상</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-card--reverse reveal">
+            <div class="project-card__media">
+              <img src="assets/img/goldenhour/emergency.jpg" alt="골든아워 응급실 추천 화면" loading="lazy" width="800" height="500">
+            </div>
+            <div class="project-card__body">
+              <p class="project-card__no">02 · team code blue · 2026.09 – 11</p>
+              <h3 class="project-card__title">골든아워</h3>
+              <p>실시간 병상과 실제 도로 소요시간을 함께 따져, 지금 가장 빨리 갈 수 있고 자리도 있는 응급실을 순서대로 알려 주는 웹 서비스</p>
+              <dl class="meta">
+                <dt>role</dt><dd>백엔드 리드 · 프론트 기능 구현</dd>
+                <dt>team</dt><dd>4인</dd>
+              </dl>
+              <ul class="tags" aria-label="사용 기술"><li>React 19</li><li>TypeScript</li><li>Spring Boot 4.1</li><li>PostgreSQL</li><li>Kakao API</li><li>Docker</li></ul>
+              <div class="btn-row">
+                <a class="btn btn--primary" href="goldenhour.html">상세 보기</a>
+                <button class="btn btn--ghost" type="button" data-video="assets/video/goldenhour-demo.mp4" data-video-title="골든아워 화면 시연">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>시연 영상</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FLOW (동적) ================= -->
+    <section class="section section--soft" id="flow">
+      <div class="container">
+        <p class="eyebrow">request flow</p>
+        <h2 class="section-title reveal">요청은 이렇게 흐릅니다</h2>
+        <p class="section-lead reveal">프로젝트와 시나리오를 고르고 "요청 보내기"를 누르면, 실제 구조대로 요청이 서버와 DB, 외부 API를 거쳐 돌아오는 과정이 재생됩니다.</p>
+        <div class="flow reveal" data-flow="ootd,gh"></div>
+      </div>
+    </section>
+
+    <!-- ================= TECH ================= -->
+    <section class="section" id="tech">
+      <div class="container">
+        <p class="eyebrow">tech</p>
+        <h2 class="section-title reveal">같은 Spring Boot, 다른 선택</h2>
+        <p class="section-lead reveal">OOTD는 모든 데이터가 "사용자별"이라 키 하나로 조회가 끝나는 DynamoDB, 골든아워는 병원·병상 이력·검색 기록이 서로 연결되고 위치 검색 확장이 필요해 PostgreSQL을 썼습니다.</p>
+        <div class="table-wrap reveal">
+          <table class="compare-table">
+            <caption class="sr-only">두 프로젝트의 계층별 기술 비교</caption>
+            <thead><tr><th scope="col">layer</th><th scope="col">OOTD-LOGIC</th><th scope="col">골든아워</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">frontend</th><td><strong>HTML · CSS · JavaScript</strong>Spring Boot static으로 함께 서빙</td><td><strong>React 19 · TypeScript · Vite</strong>React Router 7, axios, PWA</td></tr>
+              <tr><th scope="row">backend</th><td><strong>Spring Boot 3.3 · Java 17</strong>JWT(Access + Refresh), BCrypt</td><td><strong>Spring Boot 4.1 · Java 17</strong>Spring Data JPA, 1분 주기 동기화</td></tr>
+              <tr><th scope="row">database</th><td><strong>DynamoDB · 4 tables</strong>전부 userId 파티션 키, GSI 없음</td><td><strong>PostgreSQL 16 · 7 tables</strong>DynamoDB 검토 후 관계형으로 결정</td></tr>
+              <tr><th scope="row">external</th><td><strong>S3 · Bedrock · 기상청</strong>사진 저장 · 사진 분석과 코디 추천 · 날씨</td><td><strong>국립중앙의료원 · Kakao · 공공데이터</strong>실시간 병상 · 지도/길찾기 · 약국</td></tr>
+              <tr><th scope="row">infra</th><td><strong>AWS EC2</strong>jar 단일 실행 · :8095</td><td><strong>Docker Compose (로컬)</strong>시연은 ngrok · cloudflared 터널</td></tr>
+              <tr><th scope="row">git</th><td><strong>115 commits · 6 branches</strong>기능별 feature 브랜치 + 개인 브랜치</td><td><strong>monorepo · 6 branches</strong>backend/ · frontend/ · docs/</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= UI/UX ================= -->
+    <section class="section section--soft" id="uiux">
+      <div class="container">
+        <p class="eyebrow">ui/ux</p>
+        <h2 class="section-title reveal">화면을 설계한 기준</h2>
+        <p class="section-lead reveal">예쁘게 꾸미기보다, 사용자가 다음에 무엇을 해야 하는지 바로 알 수 있는 화면을 목표로 했습니다.</p>
+        <div class="grid-5 reveal">
+          <article><p class="card-no">01</p><h3 class="card-title">시각적 위계</h3><p class="card-text">한 화면에 핵심 버튼은 하나. OOTD는 "코디 추천 받기", 골든아워는 "지금 갈 수 있는 응급실"</p></article>
+          <article><p class="card-no">02</p><h3 class="card-title">일관성</h3><p class="card-text">OOTD 7개 화면을 색 3개 + 포인트 1개, 같은 카드 규격으로 통일</p></article>
+          <article><p class="card-no">03</p><h3 class="card-title">피드백</h3><p class="card-text">추정 시간은 "추정", 60분 지난 병상은 경고, 서버 장애 시 119 안내</p></article>
+          <article><p class="card-no">04</p><h3 class="card-title">상황 맞춤</h3><p class="card-text">급한 보호자를 위해 입력 건너뛰기, 119에 읽을 문장 자동 작성</p></article>
+          <article><p class="card-no">05</p><h3 class="card-title">개인정보</h3><p class="card-text">건강 정보는 브라우저에만, 검색 위치는 약 1km 단위로만 저장</p></article>
+        </div>
+        <div class="btn-row reveal" style="margin-top:32px">
+          <a class="btn btn--ghost" href="ootd.html#uiux">OOTD 개편 전후 비교</a>
+          <a class="btn btn--ghost" href="goldenhour.html#simulator">골든아워 순위 시뮬레이터</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">about</p>
+          <h2 class="section-title reveal">소개</h2>
+          <p class="section-lead reveal" style="margin-bottom:0">두 팀 프로젝트에서 백엔드 리드를 맡아 API 설계, 데이터베이스, AWS 배포를 담당했습니다. 서버만 만드는 데서 끝내지 않고 사용자가 실제로 보는 화면과 흐름까지 직접 고쳐 보며, 요청이 화면에서 서버와 DB까지 어떻게 이어지는지 전체를 이해하는 것을 목표로 합니다.</p>
+        </div>
+        <ul class="timeline reveal" aria-label="활동">
+          <li><span class="when">2026.09 – 11</span>골든아워 · 팀 코드블루 백엔드 리드</li>
+          <li><span class="when">2026.03 – 11</span>OOTD-LOGIC · 팀 Trion 팀장, 백엔드 / 배포 / AI 연동, UI/UX 개편</li>
+          <li><span class="when">재학</span>신구대학교 컴퓨터소프트웨어과</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <section class="contact" id="contact">
+      <div class="container">
+        <p class="eyebrow">contact</p>
+        <h2 class="section-title reveal">연락처</h2>
+        <p class="section-lead reveal">프로젝트 코드는 GitHub에서 볼 수 있습니다.</p>
+        <ul class="contact-list reveal">
+          <li><span class="k">github</span><a href="https://github.com/qkrgksql0123-ops" target="_blank" rel="noopener">github.com/qkrgksql0123-ops</a></li>
+          <li><span class="k">email</span><a href="mailto:qkrgskql0123@gmail.com">qkrgskql0123@gmail.com</a></li>
+        </ul>
+      </div>
+    </section>
+    <div class="site-footer container">© 2026 박한비 · built with html, css, vanilla js · hosted on github pages</div>
+  </footer>
+
+  <dialog class="video-modal" id="video-modal" aria-labelledby="video-modal-title">
+    <div class="video-modal__bar"><span class="video-modal__title" id="video-modal-title">데모 영상</span><button class="video-modal__close" type="button" aria-label="닫기">×</button></div>
+    <div class="video-modal__frame"></div>
+  </dialog>
+  <script src="js/main.js"></script>
+</body>
+</html>
