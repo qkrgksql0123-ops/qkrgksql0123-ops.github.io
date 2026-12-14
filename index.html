@@ -13,6 +13,12 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <!-- 인트로 로더 (js/fx.js · 세션당 1번, 클릭하면 건너뜀) -->
+  <div id="loader" aria-hidden="true">
+    <p class="ld-name"><span>박한비<em>.</em></span></p>
+    <div class="ld-row"><span>full-stack project portfolio · 2026</span><span class="ld-num">000</span></div>
+    <div class="ld-bar"><i></i></div>
+  </div>
   <a class="skip-link" href="#main">본문 바로가기</a>
 
   <header class="site-header">
@@ -24,11 +30,11 @@
       <nav class="site-nav" id="site-nav" aria-label="주 메뉴">
         <ul class="nav-list">
           <li><a href="#home" aria-current="page">home</a></li>
+          <li><a href="about.html">about me</a></li>
           <li><a href="#projects">projects</a></li>
           <li><a href="#flow">flow</a></li>
           <li><a href="#tech">tech</a></li>
           <li><a href="#uiux">ui/ux</a></li>
-          <li><a href="#contact">contact</a></li>
         </ul>
       </nav>
     </div>
@@ -39,13 +45,14 @@
     <section class="hero" id="home">
       <div class="container hero-grid">
         <div>
-          <p class="eyebrow">full-stack project portfolio · 2026</p>
-          <h1 class="hero-title">서버에서 화면까지,<br>요청이 지나가는 길을<br><em>직접 만든</em> 개발자</h1>
-          <p class="hero-desc">신구대학교 컴퓨터소프트웨어과 박한비입니다. 두 팀 프로젝트에서 백엔드 리드를 맡아 API·DB·AWS를 설계하고, 화면과 사용자 흐름까지 직접 구현했습니다.</p>
+          <p class="eyebrow">full-stack developer · portfolio 2026</p>
+          <h1 class="hero-name">박한비<span>.</span></h1>
+          <p class="hero-title">서버에서 화면까지, 요청이 지나가는 길을 <em>직접 만든</em> 개발자</p>
+          <p class="hero-desc">신구대학교 컴퓨터소프트웨어과 · 두 팀 프로젝트에서 백엔드 리드를 맡아 API·DB·AWS를 설계하고, 화면과 사용자 흐름까지 직접 구현했습니다.</p>
           <div class="btn-row">
             <a class="btn btn--primary" href="#projects">프로젝트 보기
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <a class="btn btn--ghost" href="#flow">요청 흐름 실행해 보기</a>
+            <a class="btn btn--ghost" href="about.html">About Me</a>
           </div>
           <ul class="hero-stats" aria-label="요약">
             <li><b>2</b><span>풀스택 팀 프로젝트</span></li>
@@ -83,6 +90,11 @@
       </div>
     </section>
 
+
+    <!-- 기술 스택 띠 -->
+    <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Java</span><span>Spring Boot</span><span>JPA</span><span>JWT</span><span>DynamoDB</span><span>PostgreSQL</span><span>React</span><span>TypeScript</span><span>AWS EC2</span><span>S3</span><span>Bedrock</span><span>Docker</span><span>Kakao API</span><span>REST API</span><span>Java</span><span>Spring Boot</span><span>JPA</span><span>JWT</span><span>DynamoDB</span><span>PostgreSQL</span><span>React</span><span>TypeScript</span><span>AWS EC2</span><span>S3</span><span>Bedrock</span><span>Docker</span><span>Kakao API</span><span>REST API</span></div></div>
+    <div class="marquee rev" aria-hidden="true" style="padding-top:0"><div class="marquee-track"><span>OOTD-LOGIC</span><span>골든아워</span><span>28 APIs</span><span>11 Tables</span><span>115 Commits</span><span>Full-Stack</span><span>Backend Lead</span><span>UI/UX</span><span>OOTD-LOGIC</span><span>골든아워</span><span>28 APIs</span><span>11 Tables</span><span>115 Commits</span><span>Full-Stack</span><span>Backend Lead</span><span>UI/UX</span><span>OOTD-LOGIC</span><span>골든아워</span><span>28 APIs</span><span>11 Tables</span><span>115 Commits</span><span>Full-Stack</span><span>Backend Lead</span><span>UI/UX</span></div></div>
+
     <!-- ================= PROJECTS ================= -->
     <section class="section" id="projects">
       <div class="container">
@@ -95,7 +107,7 @@
             <div class="project-card__media">
               <img src="assets/img/ootd/after_index.jpg" alt="OOTD-LOGIC 메인 화면" loading="lazy" width="1440" height="900">
             </div>
-            <div class="project-card__body">
+            <div class="project-card__body" data-no="01">
               <p class="project-card__no">01 · team trion · 2026.03 – 11</p>
               <h3 class="project-card__title">OOTD-LOGIC</h3>
               <p>날씨·내 옷장·퍼스널 컬러를 조합해 오늘의 코디를 추천하는 AI 패션 추천 웹 서비스</p>
@@ -116,7 +128,7 @@
             <div class="project-card__media">
               <img src="assets/img/goldenhour/emergency.jpg" alt="골든아워 응급실 추천 화면" loading="lazy" width="800" height="500">
             </div>
-            <div class="project-card__body">
+            <div class="project-card__body" data-no="02">
               <p class="project-card__no">02 · team code blue · 2026.09 – 11</p>
               <h3 class="project-card__title">골든아워</h3>
               <p>실시간 병상과 실제 도로 소요시간을 함께 따져, 지금 가장 빨리 갈 수 있고 자리도 있는 응급실을 순서대로 알려 주는 웹 서비스</p>
@@ -191,40 +203,34 @@
 
     <!-- ================= ABOUT ================= -->
     <section class="section" id="about">
-      <div class="container about-grid">
-        <div>
-          <p class="eyebrow">about</p>
-          <h2 class="section-title reveal">소개</h2>
-          <p class="section-lead reveal" style="margin-bottom:0">두 팀 프로젝트에서 백엔드 리드를 맡아 API 설계, 데이터베이스, AWS 배포를 담당했습니다. 서버만 만드는 데서 끝내지 않고 사용자가 실제로 보는 화면과 흐름까지 직접 고쳐 보며, 요청이 화면에서 서버와 DB까지 어떻게 이어지는지 전체를 이해하는 것을 목표로 합니다.</p>
-        </div>
-        <ul class="timeline reveal" aria-label="활동">
-          <li><span class="when">2026.09 – 11</span>골든아워 · 팀 코드블루 백엔드 리드</li>
-          <li><span class="when">2026.03 – 11</span>OOTD-LOGIC · 팀 Trion 팀장, 백엔드 / 배포 / AI 연동, UI/UX 개편</li>
-          <li><span class="when">재학</span>신구대학교 컴퓨터소프트웨어과</li>
-        </ul>
+      <div class="container">
+        <a class="about-teaser reveal" href="about.html">
+          <span class="avatar sm" aria-hidden="true">HB</span>
+          <span><b>About Me · Contact</b><span>박한비 · 학력 · 관심 분야 · 활동 · 기술 스택 · 연락처</span></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
       </div>
     </section>
   </main>
 
   <footer>
-    <section class="contact" id="contact">
-      <div class="container">
-        <p class="eyebrow">contact</p>
-        <h2 class="section-title reveal">연락처</h2>
-        <p class="section-lead reveal">프로젝트 코드는 GitHub에서 볼 수 있습니다.</p>
-        <ul class="contact-list reveal">
-          <li><span class="k">github</span><a href="https://github.com/qkrgksql0123-ops" target="_blank" rel="noopener">github.com/qkrgksql0123-ops</a></li>
-          <li><span class="k">email</span><a href="mailto:qkrgskql0123@gmail.com">qkrgskql0123@gmail.com</a></li>
-        </ul>
-      </div>
-    </section>
+
     <div class="site-footer container">© 2026 박한비 · built with html, css, vanilla js · hosted on github pages</div>
   </footer>
 
+  <nav class="side-nav" aria-label="섹션 이동">
+    <a href="#home"><span>home</span><i></i></a>
+    <a href="#projects"><span>projects</span><i></i></a>
+    <a href="#flow"><span>flow</span><i></i></a>
+    <a href="#tech"><span>tech</span><i></i></a>
+    <a href="#uiux"><span>ui/ux</span><i></i></a>
+    <a href="#about"><span>about</span><i></i></a>
+  </nav>
   <dialog class="video-modal" id="video-modal" aria-labelledby="video-modal-title">
     <div class="video-modal__bar"><span class="video-modal__title" id="video-modal-title">데모 영상</span><button class="video-modal__close" type="button" aria-label="닫기">×</button></div>
     <div class="video-modal__frame"></div>
   </dialog>
   <script src="js/main.js"></script>
+  <script src="js/fx.js"></script>
 </body>
 </html>

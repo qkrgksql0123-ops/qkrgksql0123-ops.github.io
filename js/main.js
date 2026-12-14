@@ -305,9 +305,9 @@ function mountFlow(root) {
 
   root.innerHTML = `
     <div class="flow-top">
-      <div class="tabs" data-r="proj" ${keys.length < 2 ? 'hidden' : ''}></div>
-      <div class="tabs" data-r="scen" aria-label="요청 시나리오"></div>
-      <button class="btn btn--primary" type="button" data-r="run">▶ 요청 보내기</button>
+      <div class="flow-row" ${keys.length < 2 ? 'hidden' : ''}><span class="lbl">1. 프로젝트</span><div class="tabs lv1" data-r="proj" aria-label="프로젝트"></div></div>
+      <div class="flow-row"><span class="lbl">${keys.length < 2 ? '' : '2. '}시나리오</span><div class="tabs lv2" data-r="scen" aria-label="요청 시나리오"></div></div>
+      <button class="btn btn--primary flow-run" type="button" data-r="run">▶ 요청 보내기</button>
     </div>
     <div class="flow-main">
       <svg class="flow-svg" viewBox="0 0 760 340" role="img"></svg>
