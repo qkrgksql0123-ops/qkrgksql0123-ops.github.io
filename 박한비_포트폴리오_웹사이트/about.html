@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Me | 박한비</title>
+  <meta name="description" content="OOTD-LOGIC과 골든아워, 두 개의 풀스택 팀 프로젝트를 요청 흐름·API·UI/UX 중심으로 정리한 포트폴리오입니다.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">hanbi<span>.dev</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="주 메뉴">
+        <ul class="nav-list">
+          <li><a href="index.html#home">home</a></li>
+          <li><a href="about.html" aria-current="page">about me</a></li>
+          <li><a href="index.html#projects">projects</a></li>
+          <li><a href="index.html#flow">flow</a></li>
+          <li><a href="index.html#tech">tech</a></li>
+          <li><a href="index.html#uiux">ui/ux</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="case-hero">
+      <div class="container">
+        <a class="back-link" href="index.html">← cd ~</a>
+        <p class="eyebrow">about me</p>
+        <h1 class="case-title">About Me</h1>
+      </div>
+    </section>
+    <section class="section" style="border:0">
+      <div class="container">
+        <div class="profile">
+          <article class="profile-card">
+            <div class="avatar" aria-hidden="true">HB</div>
+            <h2 class="profile-name">박한비</h2>
+            <p class="profile-role">Full-Stack Developer · Backend Lead</p>
+            <dl class="profile-info">
+              <div><dt>학력</dt><dd>신구대학교 컴퓨터소프트웨어과 (3년제)<br><span>졸업 예정</span></dd></div>
+              <div><dt>관심 분야</dt><dd><ul class="tags"><li>백엔드</li><li>네트워크</li><li>클라우드 인프라</li></ul></dd></div>
+              <div><dt>email</dt><dd><a href="mailto:qkrgskql0123@gmail.com">qkrgskql0123@gmail.com</a></dd></div>
+              <div><dt>github</dt><dd><a href="https://github.com/qkrgksql0123-ops" target="_blank" rel="noopener">qkrgksql0123-ops</a></dd></div>
+            </dl>
+          </article>
+          <div class="profile-body">
+            <h3 class="profile-sub">소개</h3>
+            <p class="section-lead" style="margin-bottom:36px">두 팀 프로젝트에서 백엔드 리드를 맡아 API 설계, 데이터베이스, AWS 배포를 담당했습니다. 서버만 만드는 데서 끝내지 않고 사용자가 실제로 보는 화면과 흐름까지 직접 고쳐 보며, 요청이 화면에서 서버와 DB까지 어떻게 이어지는지 전체를 이해하는 것을 목표로 합니다.</p>
+
+            <h3 class="profile-sub">활동</h3>
+            <ul class="timeline" aria-label="활동" style="margin-bottom:36px">
+              <li><span class="when">2026.09 – 11</span>골든아워 · 팀 코드블루 백엔드 리드</li>
+              <li><span class="when">2026.03 – 11</span>OOTD-LOGIC · 팀 Trion 팀장, 백엔드 / 배포 / AI 연동, UI/UX 개편</li>
+              <li><span class="when">재학</span>신구대학교 컴퓨터소프트웨어과</li>
+            </ul>
+
+            <h3 class="profile-sub">기술 스택</h3>
+            <div class="stack-grid">
+              <div><b>backend</b><ul class="tags"><li>Java</li><li>Spring Boot</li><li>JPA</li><li>JWT</li></ul></div>
+              <div><b>data</b><ul class="tags"><li>DynamoDB</li><li>PostgreSQL</li></ul></div>
+              <div><b>frontend</b><ul class="tags"><li>HTML/CSS/JS</li><li>React</li><li>TypeScript</li></ul></div>
+              <div><b>infra</b><ul class="tags"><li>AWS EC2</li><li>S3</li><li>Bedrock</li><li>Docker</li></ul></div>
+            </div>
+
+            <div class="btn-row" style="margin-top:36px">
+              <a class="btn btn--primary" href="index.html#projects">프로젝트 보기</a>
+              <a class="btn btn--ghost" href="https://github.com/qkrgksql0123-ops" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <section class="contact" id="contact">
+      <div class="container">
+        <p class="eyebrow">contact</p>
+        <h2 class="section-title">연락처</h2>
+        <p class="section-lead">궁금한 점이나 피드백은 이메일로 보내 주세요. 프로젝트 코드는 GitHub에서 볼 수 있습니다.</p>
+        <ul class="contact-list" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+          <li><span class="k">github</span><a href="https://github.com/qkrgksql0123-ops" target="_blank" rel="noopener">github.com/qkrgksql0123-ops</a></li>
+          <li><span class="k">portfolio</span><a href="https://qkrgksql0123-ops.github.io">qkrgksql0123-ops.github.io</a></li>
+          <li><span class="k">email</span><a href="mailto:qkrgskql0123@gmail.com">qkrgskql0123@gmail.com</a></li>
+        </ul>
+      </div>
+    </section>
+  </footer>
+  <div class="site-footer container">© 2026 박한비 · built with html, css, vanilla js · hosted on github pages</div>
+
+  <dialog class="video-modal" id="video-modal" aria-labelledby="video-modal-title">
+    <div class="video-modal__bar"><span class="video-modal__title" id="video-modal-title">데모 영상</span><button class="video-modal__close" type="button" aria-label="닫기">×</button></div>
+    <div class="video-modal__frame"></div>
+  </dialog>
+  <script src="js/main.js"></script>
+  <script src="js/fx.js"></script>
+</body>
+</html>
